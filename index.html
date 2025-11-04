@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Personal portfolio of Huyen Huynh – Computer Science student at Fulbright University Vietnam" />
+  <meta name="theme-color" content="#B56576" />
+  <title>Huyen Huynh – Personal Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./images/favicon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles & Scripts -->
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="top-nav" aria-label="Section navigation">
+    <div class="top-nav__inner">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#notebook">Notebook</a>
+    </div>
+  </nav>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <img src="./images/portrait.png" alt="Portrait of Huyen Huynh" />
+    <div class="header-content">
+      <h1>Hi! I'm Huyen Huynh</h1>
+      <p class="tagline">Computer Science Student | Web Developer | Creative Thinker</p>
+      <p class="intro">
+        Motivated Computer Science student at Fulbright University Vietnam
+        Experienced in software development, data analysis, and teaching. Passionate about using creativity +
+        analytical thinking to solve real-world problems.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ABOUT ===== -->
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+
+      <div class="about-bento">
+        <!-- A: What can I help you with? -->
+        <div class="box box-a">
+          <h3>What can I help you with?</h3>
+          <ul class="plain">
+            <li><strong>Websites & mini-apps:</strong> clean, responsive designs for portfolios and small projects.</li>
+            <li><strong>Data visualization:</strong> turning raw data into understandable insights and charts.</li>
+            <li><strong>Creative design:</strong> posters, social media graphics, and short videos.</li>
+            <li><strong>English tutoring:</strong> communication and IELTS improvement programs.</li>
+          </ul>
+          <p>If your idea is small but meaningful, I'd love to help make it real!</p>
+        </div>
+
+        <!-- B: Education & Experience -->
+        <div class="box box-b">
+          <h3>Education & Experience</h3>
+          <p><strong>Fulbright University Vietnam</strong> — Ho Chi Minh City<br/>
+            B.S. in Computer Science, <em>Expected May 2027</em><br/>
+            President’s Scholarship | Major GPA: 3.7/4
+          </p>
+          <p><strong>Relevant Coursework:</strong> Machine Learning, Data Analysis, Algorithms, Web Development</p>
+          <hr/>
+          <p><strong>Experience:</strong> Co-founded “Binh Thuan’s Crocuses” (free English lessons for 100+ children; raised 3M VND); Also a passionate English tutor.</p>
+        </div>
+
+        <!-- Image -->
+        <figure class="box box-img">
+          <img src="./images/about.png" alt="Studying and coding at a desk" />
+          <figcaption>Always learning. Always building.</figcaption>
+        </figure>
+
+        <!-- C: Skills -->
+        <div class="box box-c">
+          <h3>Skills</h3>
+          <p><strong>Programming:</strong> Python, C/C++, Java, JavaScript, HTML</p>
+          <p><strong>Tools:</strong> Figma, Photoshop, SQL, RStudio</p>
+          <p><strong>Other:</strong> Git/GitHub, Microsoft Office</p>
+          <p><strong>Languages:</strong> Vietnamese (Native), English (Advanced), Japanese (Intermediate)</p>
+        </div>
+
+        <!-- D: Interests -->
+        <div class="box box-d">
+          <h3>Interests</h3>
+          <p>Web development, visual design, language learning, and multimedia storytelling.<p>
+          <p>Outside of tech, I love creating digital art, editing videos, and exploring new café spots for study inspiration!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="grid">
+        <!-- 1. Personal Portfolio -->
+        <article class="card project-card">
+          <img src="./images/portfolio.png" alt="Screenshot of Huyen Huynh's personal portfolio website" class="project-img" />
+          <h3>Personal Portfolio Website</h3>
+          <p class="project-description">
+            Designed and developed a responsive personal portfolio using HTML, CSS, and JavaScript. Includes an interactive notebook and custom sections for projects, contact, and achievements.
+          </p>
+          <p class="tech-stack"><strong>Stack:</strong> HTML, CSS, JavaScript</p>
+          <div class="project-links">
+            <a href="#">This Website</a>
+          </div>
+        </article>
+
+        <!-- 2. Card Saga -->
+        <article class="card project-card">
+          <img src="./images/uno.png" alt="Playing cards interface for Poker and Blackjack game" class="project-img" />
+          <h3>Card Saga – Poker &amp; Blackjack</h3>
+          <p class="project-description">
+            Developed an interactive card game in Java featuring both Poker and Blackjack modes, complete with deck shuffling, score calculation, and GUI interface.
+          </p>
+          <p class="tech-stack"><strong>Stack:</strong> Java, OOP, GUI</p>
+          <div class="project-links">
+            <a href="https://github.com/28huyenhuynh/CS2_FINAL_PROJECT">GitHub</a>
+          </div>
+        </article>
+
+        <!-- 3. Chinese Postman -->
+        <article class="card project-card">
+          <img src="./images/math.png" alt="Graph traversal visualization for Chinese Postman Problem" class="project-img" />
+          <h3>Solver for Chinese Postman Problem</h3>
+          <p class="project-description">
+            Implemented graph traversal algorithms in Java to efficiently solve the Chinese Postman Problem, optimizing traversal paths through cycle detection and edge balancing.
+          </p>
+          <p class="tech-stack"><strong>Stack:</strong> Java, Graph Algorithms</p>
+          <div class="project-links">
+            <a href="https://github.com/28huyenhuynh/Chinese-Postman-Problem-Solver-">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get In Touch</h2>
+      <div class="contact-container">
+        <div class="card contact-info">
+          <h3>Contact Information</h3>
+          <p><strong>Email:</strong> <a href="mailto:huyen.huynh.230163@student.fulbright.edu.vn">huyen.huynh.230163@student.fulbright.edu.vn</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+84939739373">(+84) 939 739 373</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/28huyenhuynh" target="_blank">github.com/28huyenhuynh</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/huyên-huỳnh-11636131" target="_blank">linkedin.com/in/huyên-huỳnh-11636131</a></p>
+          <p><strong>Location:</strong> District 7, Ho Chi Minh City, Vietnam 🇻🇳</p>
+        </div>
+
+        <div class="card contact-form">
+          <h3>Send Me a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email *</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="I'd love to hear from you!" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">✉️ Send Message</button>
+            <div id="formMessage" class="form-message"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notebook Feature Section -->
+    <section aria-labelledby="notebook">
+      <h2 id="notebook">My Personal Notebook</h2>
+      <div class="card notebook-container">
+        <p class="notebook-description">
+          <strong>Quick Note-Taking Space</strong><br>
+          Capture your thoughts, ideas, and reminders on the fly! Notes are saved during your browser session and appear instantly. Perfect for brainstorming or keeping track of important tasks.
+        </p>
+        
+        <!-- Note Input Area -->
+        <div class="note-input-area">
+          <label for="noteText" class="visually-hidden">Note content</label>
+          <textarea 
+            id="noteText" 
+            rows="4" 
+            placeholder="💭 Type your note here... (e.g., 'Meeting with advisor at 3 PM tomorrow' or 'Remember to review JavaScript concepts')"
+            aria-label="Note text input"
+          ></textarea>
+          <button id="addNoteBtn" class="add-note-btn">
+            <span>➕</span> Add Note
+          </button>
+          <div id="noteError" class="error-message" role="alert" aria-live="assertive"></div>
+        </div>
+        
+        <!-- Notes Display Area -->
+        <div id="notesContainer" class="notes-display">
+          <p class="empty-state" id="emptyState">
+            No notes yet. Start by adding your first note above!<br>
+            <small style="opacity: 0.7; margin-top: 8px; display: block;">Your notes will appear here in real-time.</small>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© <span id="currentYear"></span> Huyen Huynh. Crafted with love using HTML, CSS, and JavaScript.</p>
+  </footer>
+</body>
+</html>
